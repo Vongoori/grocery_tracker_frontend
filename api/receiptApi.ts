@@ -35,3 +35,8 @@ export const getReceiptStatus = async (id) => {
   const response = await api.get(`/api/receipts/status/${id}`);
   return response.data;
 };
+
+export const retryReceiptProcessing = async (id) => {
+  const response = await api.post(`/api/receipts/retry/${id}`);
+  return response.data;
+};
